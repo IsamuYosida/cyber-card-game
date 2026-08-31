@@ -27,7 +27,7 @@
 ## 🚀 Установка и запуск
 ```bash
 # Клонируйте репозиторий
-git clone https://github.com/ваш-username/cyber-conflict-game.git
+git clone https://github.com/IsamuYosida/cyber-conflict-game.git
 # Перейдите в директорию проекта
 cd cyber-conflict-game
 # Установите зависимости
